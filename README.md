@@ -22,3 +22,5 @@ erDiagram
   transactions }|--|| categories : ""
 ```
 
+- actual devlog
+![](docs/devlog/day1/recording.gif)
