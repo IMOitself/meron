@@ -1,5 +1,24 @@
 # Meron
 track expenses, positively:D
 
-## devlog
-TODO: akjsfkjabkgjvbab idk
+
+## DAY 1 relearn sql commands
+- ERD diagram
+```mermaid
+erDiagram
+  transactions {
+    string title PK
+    string amount
+    string more_details
+    int category_id FK
+  }
+
+  categories {
+    string name PK
+    string color_hex
+    string icon
+  }
+
+  transactions }|--|| categories : ""
+```
+
