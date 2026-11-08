@@ -25,7 +25,7 @@ erDiagram
 - actual devlog
 ![](docs/devlog/day1/recording.gif)
 
-## DAY 2 call sql commands using python & java
+## DAY 2 call sql commands using java
 
 - run java file
 ```
@@ -35,3 +35,12 @@ java -cp "classes;sqlite-jdbc-3.54.1.0.jar" Main
 
 - actual devlog
 ![](docs/devlog/day2/recording.gif)
+
+## DAY 3 call sql commands using python
+- run python file
+```
+python main.py
+```
+
+- actual devlog
+![](docs/devlog/day3/recording.gif)
