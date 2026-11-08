@@ -24,3 +24,11 @@ erDiagram
 
 - actual devlog
 ![](docs/devlog/day1/recording.gif)
+
+## DAY 2 call sql commands using python & java
+
+- run java file
+```
+javac -d classes *.java
+java -cp "classes" Main
+```
