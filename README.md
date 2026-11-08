@@ -30,5 +30,8 @@ erDiagram
 - run java file
 ```
 javac -d classes *.java
-java -cp "classes" Main
+java -cp "classes;sqlite-jdbc-3.54.1.0.jar" Main
 ```
+
+- actual devlog
+![](docs/devlog/day2/recording.gif)
