@@ -26,10 +26,15 @@ erDiagram
 - actual devlog
 ![](docs/devlog/day1/recording.gif)
 
+- ```
+  first time learning mermaid diagrams
+  first time learning sqlite
+  ```
+
 ## DAY 2 call sql commands using java
 
 - run java file
-```
+```bash
 javac -d classes *.java
 java -cp "classes;sqlite-jdbc-3.54.1.0.jar" Main
 ```
@@ -37,12 +42,22 @@ java -cp "classes;sqlite-jdbc-3.54.1.0.jar" Main
 - actual devlog
 ![](docs/devlog/day2/recording.gif)
 
+- ```
+  first time learning sqlite jdbc
+  discovered its much better to do apt install default-jdk
+  ```
+
 ## DAY 3 call sql commands using python
 - run python file
-```
+```bash
 python main.py
 ```
 
 - actual devlog
 ![](docs/devlog/day3/recording.gif)
+
+- ```
+  first time learning python sqlite3
+  ```
+
 </details>
