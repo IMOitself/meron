@@ -1,1 +1,3 @@
-window.alert("hi world:D")
+window.onload = function(){
+  alert("hi world:D");
+}
