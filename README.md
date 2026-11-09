@@ -60,4 +60,9 @@ python main.py
   first time learning python sqlite3
   ```
 
+## DAY 4 ui design using html/css/js
+
+- **html preview:**
+  [ui-design/index.html](https://htmlpreview.github.io/?https://github.com/IMOitself/meron/ui-design/index.html)
+
 </details>
