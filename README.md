@@ -1,7 +1,35 @@
 # Meron
 track expenses, positively:D
 
-<details><summary><code>devlogs<code></summary>
+this README.md file is handwritten and not AI generated. just wanted to be clear:D
+
+<details><summary><code>commit messages</code></summary>
+
+- `feat` - add, remove, modify a feature
+- `fix` - bugs. be descriptive pls
+- `chore` - code refactor, comments, things users wont see
+- `repo` - git related, anything viewable only on github
+- `docs` - edit README.md, devlogs
+
+sample:
+```
+feat: add ketchup on my hotdog sandwhich
+fix: ketchup bottle has never been refilled yet
+chore: rename variable 'ketchup' to 'ketchupBottle'
+repo: add github actions for refilling ketchup
+readme: add reason why i use ketchup on this sample
+```
+
+specific stuff:
+- `feat UI` - ui designs (html/css/js)
+- `feat FE` - frontend
+- `feat BE` - backend
+
+sometimes i forgor to follow these rules. thats why its here in the first place:D
+
+</details>
+
+<details><summary><code>devlogs</code></summary>
 
 ## DAY 1 relearn sql commands
 - ERD diagram
