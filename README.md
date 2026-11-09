@@ -1,6 +1,7 @@
 # Meron
 track expenses, positively:D
 
+<details><summary><code>devlogs<code></summary>
 
 ## DAY 1 relearn sql commands
 - ERD diagram
@@ -44,3 +45,4 @@ python main.py
 
 - actual devlog
 ![](docs/devlog/day3/recording.gif)
+</details>
