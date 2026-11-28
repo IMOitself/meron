@@ -1,7 +1,8 @@
 # Meron
 track expenses, positively:D
 
-this README.md file is handwritten and not AI generated. just wanted to be clear:D
+all my README markdowns and commit messages are handmade, no AI used.
+just wanted to be clear:D
 
 <details><summary><code>commit messages</code></summary>
 
@@ -28,8 +29,6 @@ specific stuff:
 sometimes i forgor to follow these rules. thats why its here in the first place:D
 
 </details>
-
-<details><summary><code>devlogs</code></summary>
 
 ## DAY 1 relearn sql commands
 - ERD diagram
@@ -92,5 +91,3 @@ python main.py
 
 - **html preview:**
   [ui-design/index.html](https://htmlpreview.github.io/?https://github.com/IMOitself/meron/ui-design/index.html)
-
-</details>
